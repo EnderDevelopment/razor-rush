@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "momentummod",
+  "version": "1.0.0",
+  "name": "Momentum Mod",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.momentummod.MomentumMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
